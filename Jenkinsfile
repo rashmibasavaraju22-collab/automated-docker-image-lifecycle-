@@ -14,10 +14,10 @@ pipeline {
         }
 
         stage('2. Application Build & Test') {
-            steps {
-               bat 'C:\Users\student\Desktop\d'
-            }
-        }
+    steps {
+        bat 'cd /d "C:\\Users\\student\\Desktop\\d" && python app.py'
+    }
+}
 
         stage('3. Build & Tag Docker Image') {
             steps {
